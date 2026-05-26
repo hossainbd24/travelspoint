@@ -1,0 +1,6 @@
+{
+  "name": "Travel & Document Management System",
+  "description": "A full-featured multi-module travel and document management system featuring NID, Passport, Birth Certificate, and Driving License processing, with automated serial numbers, security role permissions, electronic archiving, daily reports, and system backup management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
